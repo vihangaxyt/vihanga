@@ -1,2 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://vihangayt.com/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+ <url>
+  <loc>https://vihangayt.com/</loc>
+  <lastmod>2026-12-17</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>1.0</priority>
+  <image:image><image:loc>https://vihangayt.com/avatar.jpg</image:loc><image:title>Vihanga Ranasinghe, developer from Sri Lanka</image:title></image:image>
+ </url>
+</urlset>
