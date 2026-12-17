@@ -1,0 +1,1 @@
+{"name":"vihangayt-portfolio","private":true,"scripts":{"build":"tailwindcss -i src/input.css -o style.css --minify"},"devDependencies":{"tailwindcss":"3.4.17"}}
