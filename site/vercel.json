@@ -1,1 +1,1 @@
-{"buildCommand":"npm run build","outputDirectory":"."}
+{"buildCommand":"npm run build","outputDirectory":".","cleanUrls":true,"headers":[{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]}],"redirects":[{"source":"/:path(.*)","has":[{"type":"host","value":"www.vihangayt.com"}],"destination":"https://vihangayt.com/:path","permanent":true}]}
