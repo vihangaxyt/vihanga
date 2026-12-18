@@ -1,0 +1,9 @@
+{
+  "name": "moviebox-scraper",
+  "version": "1.0.0",
+  "description": "MovieBox search, trending, details and multi-quality download scraper (plain HTTP)",
+  "main": "index.js",
+  "bin": { "moviebox": "cli.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
